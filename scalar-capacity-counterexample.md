@@ -33,7 +33,7 @@ The calculation below verifies such a choice.
 
 Pack the root interval with spacing $2\varepsilon^\rho$ and draw a uniform index from the resulting $M$ points, so $\log_2 M=\rho L+O(1)$. Nearest-index decoding of the estimate has physical error probability at most $\varepsilon^{1-\rho}$. Also $n\to\infty$ along the proposed sequence, since a tree with $n$ binary answers can decode at most $2^n$ indices per seed.
 
-Under a reference law $Q$, the index and private seed are unchanged but the observed outputs are independent fair bits. The decoding success probability under $Q$ is $1/M$. Under the auxiliary law $P_\pi$, the flip count $F$ has law $\operatorname{Bin}(n,\pi)$, even for adaptive queries. The likelihood ratio to the fair law is
+Under a reference law $Q$, the index and private seed are unchanged but the observed outputs are independent fair bits. The decoding success probability under $Q$ is $1/M$. Under the auxiliary law $P_\pi$, the flip count $F$ has law $\mathrm{Bin}(n,\pi)$, even for adaptive queries. The likelihood ratio to the fair law is
 
 ```math
 \log_2(dP_\pi/dQ)=(n-F)\log_2(2(1-\pi))+F\log_2(2\pi).
