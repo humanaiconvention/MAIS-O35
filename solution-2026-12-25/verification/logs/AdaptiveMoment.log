@@ -1,0 +1,23 @@
+AdaptiveMoment.lean:37:36: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bitMass, (hp t.1).1, (hp t.1).2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.fourthRoot_pow4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fourthRoot_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.adaptiveProb_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.adaptiveRisk_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.adaptiveProb_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.adaptiveFourthMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.smoothDist_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.inverseSqrt_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.inverseSqrt_sum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.natGap_code_injective' depends on axioms: [propext, Quot.sound]
+'O35Formal.smoothDist_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.smoothDist_inverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.smoothDist_inverse_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fourth_power_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.smoothDist_fourth_holder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.adaptive_scalar_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

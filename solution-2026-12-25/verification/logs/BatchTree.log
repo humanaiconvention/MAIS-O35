@@ -1,0 +1,8 @@
+'O35Formal.graftRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fullRisk_const'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fullRisk_add'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fullRisk_mul'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.mapFullRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fullRisk_mono'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.batchCoordinateRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fullRisk_sum'' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'O35Formal.median3_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.medianVector_pair_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.medianBatch_risk' depends on axioms: [propext, Classical.choice, Quot.sound]

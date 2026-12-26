@@ -1,0 +1,27 @@
+CompactPanel.lean:29:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+CompactPanel.lean:31:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+CompactPanel.lean:70:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+CompactPanel.lean:72:8: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+CompactPanel.lean:154:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'O35Formal.coordModel_modelCoord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.continuous_coordScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.continuous_coordQueryScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.actualCoord_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.continuous_coordRegret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.coordLegal_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.coord_joint_loss_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.continuous_coordNoReadRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.coordNoReadRisk_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+CompactPanel.lean:312:28: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+'O35Formal.finite_positive_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.compact_finite_coordinate_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.table_fiber_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.table_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_finite_panel_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]

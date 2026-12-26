@@ -1,0 +1,11 @@
+VoteProb.lean:100:20: warning: This simp argument is unused:
+  show k + 0 + l - l = k by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [countRisk]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.countedReads_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.voteProb_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.voteProb_upper_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.voteProb_lower_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]

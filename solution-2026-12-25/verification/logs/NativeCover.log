@@ -1,0 +1,3 @@
+'O35Formal.shifted_lattice_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_public_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_global_cover_exists' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'O35Formal.nativePacking_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativePackingSize_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativePackingSize_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_scalar_packing_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

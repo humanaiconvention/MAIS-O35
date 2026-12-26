@@ -1,0 +1,20 @@
+NativeAnchor.lean:32:47: warning: This simp argument is unused:
+  childParam
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [score, setProfile, Op, bitMass, bitIndex, Fintype.sum_bool]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NativeAnchor.lean:32:58: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [score, setProfile, Op, bitMass, bitIndex, childParam]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.queryScore_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.score_set_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.queryScore_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.queryScore_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_anchor_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_anchor_response' depends on axioms: [propext, Classical.choice, Quot.sound]

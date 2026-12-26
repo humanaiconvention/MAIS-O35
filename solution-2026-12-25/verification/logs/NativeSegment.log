@@ -1,0 +1,3 @@
+'O35Formal.envelopeValue_le_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeVelocity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_segment_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'O35Formal.relabelFull_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.relabelFull_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.relabelFull_within' does not depend on any axioms
+'O35Formal.fullRisk_eq_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeRelabelPolicy_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_grid_risk_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_grid_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

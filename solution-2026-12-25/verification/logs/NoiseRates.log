@@ -1,0 +1,3 @@
+'O35Formal.testNats_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.effective_noise_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.capNats_gap_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

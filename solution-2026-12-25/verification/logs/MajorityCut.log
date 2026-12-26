@@ -1,0 +1,8 @@
+MajorityCut.lean:42:62: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+MajorityCut.lean:42:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'O35Formal.cube_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_weighted_majority_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

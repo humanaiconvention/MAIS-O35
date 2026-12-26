@@ -1,0 +1,16 @@
+FullTrees.lean:30:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'O35Formal.fullRisk_eq_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fullToTree_depth' depends on axioms: [propext]
+'O35Formal.continuous_fullRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.treesWithin_mono' does not depend on any axioms
+'O35Formal.treesWithin_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fairCost_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.continuous_fairCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fairCost_sublevel' depends on axioms: [propext, Classical.choice, Quot.sound]

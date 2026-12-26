@@ -1,0 +1,6 @@
+'O35Formal.weightMedian_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.medianWeights_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.medianWeights_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.medianWeights_sep_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.medianWeights_sep_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.medianWeights_sep_same' depends on axioms: [propext, Classical.choice, Quot.sound]

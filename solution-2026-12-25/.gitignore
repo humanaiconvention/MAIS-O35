@@ -1,0 +1,14 @@
+# Generated proof build artifacts and local dependencies
+*.olean
+*.ilean
+*.c
+*.o
+*.aux
+*.log.tmp
+.lake/
+lean-4.33.0-linux/
+mathlib/
+lean4lean/
+o35-proof-closure.ndjson
+__pycache__/
+reproduced-results.json

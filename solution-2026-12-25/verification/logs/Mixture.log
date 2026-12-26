@@ -1,0 +1,3 @@
+'O35Formal.finiteLaw_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.finiteLaw_lintegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_finite_prior_to_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

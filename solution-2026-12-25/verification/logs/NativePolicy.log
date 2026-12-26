@@ -1,0 +1,5 @@
+'O35Formal.nativeReportLoss_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeLabelMean_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeFullRisk_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeFullRisk_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_uniform_tight_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

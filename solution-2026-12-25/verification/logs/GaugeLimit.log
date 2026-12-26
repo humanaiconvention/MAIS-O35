@@ -1,0 +1,7 @@
+'O35Formal.gaugeR_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.gaugeTail_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.gaugeTail_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.gaugeCompacts_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.gaugeCompacts_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fair_gauge_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_uniform_gauge_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

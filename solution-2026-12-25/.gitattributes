@@ -1,0 +1,2 @@
+# Preserve exactly the bytes used for the published source and receipt hashes.
+* -text

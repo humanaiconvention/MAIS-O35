@@ -1,0 +1,10 @@
+'O35Formal.physical_report_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.finite_report_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.gridTreeSet_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.roundFull_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.gridLP_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.gridLP_complete_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+GridLP.lean:217:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O35Formal.native_finite_LP_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]

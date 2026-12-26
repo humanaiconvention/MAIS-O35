@@ -1,0 +1,27 @@
+Osc.lean:25:5: warning: Variable name `hAU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hAU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Osc.lean:25:37: warning: Variable name `hAL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hAL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Osc.lean:26:5: warning: Variable name `hVU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Osc.lean:26:37: warning: Variable name `hVL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hVL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'O35Formal.arcOsc_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.arcOsc_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.arcOsc_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

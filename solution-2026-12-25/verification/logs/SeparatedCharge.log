@@ -1,0 +1,19 @@
+SeparatedCharge.lean:12:15: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SeparatedCharge.lean:135:12: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [two_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+SeparatedCharge.lean:105:76: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+SeparatedCharge.lean:105:76: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'O35Formal.invSquare_telescoping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.invSquare_sum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.separated_charge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

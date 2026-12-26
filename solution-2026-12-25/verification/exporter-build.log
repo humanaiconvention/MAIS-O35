@@ -1,0 +1,6 @@
+✔ [2/6] Built Export (15s)
+✔ [3/6] Built Main (1.7s)
+✔ [4/6] Built Main:c.o (264ms)
+✔ [5/6] Built Export:c.o (3.9s)
+✔ [6/6] Built lean4export:exe (2.4s)
+Build completed successfully (6 jobs).

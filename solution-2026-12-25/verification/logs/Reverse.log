@@ -1,0 +1,6 @@
+Reverse.lean:47:10: warning: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+Reverse.lean:50:8: warning: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+'O35Formal.nativeConstraint_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.envelopeValue_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_feasible_to_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_envelope_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]

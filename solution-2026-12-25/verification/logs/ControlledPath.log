@@ -1,0 +1,6 @@
+'O35Formal.NativeControlledPath.clock_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_idle_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_idle_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.NativeControlledPath.bin_compiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.NativeControlledPath.compile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.controlled_paths_to_native_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]

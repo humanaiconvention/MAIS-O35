@@ -1,0 +1,3 @@
+'O35Formal.fullRisk_likelihood_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeLabelMean_noise_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_noise_report_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

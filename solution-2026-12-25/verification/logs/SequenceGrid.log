@@ -1,0 +1,10 @@
+SequenceGrid.lean:40:19: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+SequenceGrid.lean:40:49: warning: This simp argument is unused:
+  true_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Set.mem_setOf_eq, Set.mem_univ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.native_finite_sequence_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_exact_target_sequence_family' depends on axioms: [propext, Classical.choice, Quot.sound]

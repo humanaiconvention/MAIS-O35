@@ -1,0 +1,3 @@
+'O35Formal.nativePackingSize_at_least_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.strong_packing_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_outer_rate_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

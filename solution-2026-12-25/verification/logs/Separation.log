@@ -1,0 +1,15 @@
+Separation.lean:67:38: warning: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hj, eq_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Separation.lean:67:57: warning: This simp argument is unused:
+  eq_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Pi.single_apply, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.finite_prior_separation' depends on axioms: [propext, Classical.choice, Quot.sound]

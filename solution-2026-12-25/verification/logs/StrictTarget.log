@@ -1,0 +1,2 @@
+'O35Formal.finiteReportStat_triple_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_strict_target_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+RescueGain.lean:42:23: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [if_true, finiteReportStat_const A a hs w]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.finiteReportStat_rescue_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.finiteReportStat_pair_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

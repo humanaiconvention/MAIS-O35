@@ -1,0 +1,9 @@
+BlockDrift.lean:43:35: warning: Variable name `hρ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hρ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'O35Formal.blockDrift_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.blockDrift_from_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.blockDrift_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,53 @@
+OuterLower.lean:62:16: warning: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+OuterLower.lean:135:26: warning: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.optimalLabel_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.adaptiveSecondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.optimal_second_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeModelDistance_report_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_packing_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+OuterLower.lean:324:54: warning: This simp argument is unused:
+  min_eq_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_right, max_eq_left, max_eq_right, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OuterLower.lean:324:66: warning: This simp argument is unused:
+  min_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_left, max_eq_left, max_eq_right, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OuterLower.lean:324:79: warning: This simp argument is unused:
+  max_eq_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_left, min_eq_right, max_eq_right, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OuterLower.lean:324:91: warning: This simp argument is unused:
+  max_eq_right
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [min_eq_left, min_eq_right, max_eq_left, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+OuterLower.lean:324:107: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O35Formal.adaptiveAffinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.oneReadAffinity_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.optimal_read_affinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_reliability_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

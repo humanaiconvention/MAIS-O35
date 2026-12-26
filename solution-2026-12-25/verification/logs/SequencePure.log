@@ -1,0 +1,2 @@
+'O35Formal.native_sequence_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_sequence_pure' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'O35Formal.fullIdleRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.fairIdleCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.padRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.padFairCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.pricedRisk_zero_price' depends on axioms: [propext, Classical.choice, Quot.sound]

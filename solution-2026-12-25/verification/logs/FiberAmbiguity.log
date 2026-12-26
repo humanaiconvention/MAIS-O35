@@ -1,0 +1,22 @@
+FiberAmbiguity.lean:49:11: warning: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'O35Formal.graphRadiusSet_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.graphRadiusSet_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.graphRadius_bdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.graphRadius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.graphRadius_diameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.graphRadiusSet_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.mixedRadius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.physicalRadius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeFiber_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_fiber_radius_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.mixedRadius_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.mixedRadius_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_fiber_radius_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_ambiguity_floor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_ambiguity_floor_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_ambiguity_floor_fiber_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

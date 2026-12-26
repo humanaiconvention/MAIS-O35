@@ -1,0 +1,2 @@
+'O35Formal.native_feasible_cap_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_exact_target_finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]

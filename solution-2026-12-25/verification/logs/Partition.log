@@ -1,0 +1,5 @@
+'O35Formal.acquisitionCut_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.acquisitionCut_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.acquisitionCut_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.acquisitionCut_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.acquisitionCut_bin' depends on axioms: [propext, Classical.choice, Quot.sound]

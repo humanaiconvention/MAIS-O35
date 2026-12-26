@@ -1,0 +1,4 @@
+'O35Formal.finiteReportStat_near_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.finiteReportStat_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_remote_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.finiteReportStat_remote_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

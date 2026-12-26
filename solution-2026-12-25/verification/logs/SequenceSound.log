@@ -1,0 +1,11 @@
+SequenceSound.lean:39:34: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+SequenceSound.lean:40:14: warning: This simp argument is unused:
+  Set.indicator_of_notMem htc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.native_sequence_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,29 @@
+FloorTransition.lean:24:8: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bitMass]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FloorTransition.lean:56:14: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, hne, bitMass, bitReal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.bernWeight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.bernWeight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.centered_self_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.centered_cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.centered_sum_square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.blockEstimate_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.blockEstimate_bad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scheduledTree_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scheduledTree_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.finite_panel_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+FloorTransition.lean:240:10: warning: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+'O35Formal.native_schedule_mixture_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_noReadRisk_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_above_floor_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_floor_price_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

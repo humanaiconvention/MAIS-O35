@@ -1,0 +1,91 @@
+{
+  "source_sha256": "eac653a3de4a348097c176ece63792f5f8699061f0b7171256aca178e54147e6",
+  "platform": "Linux",
+  "node_version": "v24.24.0",
+  "rows_verified": 2860,
+  "fit_records_verified": 520,
+  "model_runs": 2860000,
+  "comparison": "Every row and fit exactly equals the published sweep, with matching model and design metadata; descriptive purpose text differs for per-family runs.",
+  "family_replays": [
+    {
+      "index": 0,
+      "family": "optimal",
+      "value": 0,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "f070df05de9d18b9562492318d9a4311a6721a6113c19f6f336e2ea96c49cb5f"
+    },
+    {
+      "index": 1,
+      "family": "adversarial",
+      "value": 0.0001,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "36ec6954ab74a4738adaf1db1374c727087d7d3b01a4758c62e6ee17b311663f"
+    },
+    {
+      "index": 2,
+      "family": "adversarial",
+      "value": 0.001,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "ea0bc6b0221fe63d5d57ed9e64db427bc4b4bb311a84d0381c2d126992126098"
+    },
+    {
+      "index": 3,
+      "family": "adversarial",
+      "value": 0.01,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "51b5946720fbf6441b6d9c1d6587187151cd4aef64bbca17487f97bd4a4bc882"
+    },
+    {
+      "index": 4,
+      "family": "adversarial",
+      "value": 0.05,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "b5bce25e681fbb62cfbc7615bf2eb26bd9496fb69a0c2a1e3ba2223115a8e105"
+    },
+    {
+      "index": 5,
+      "family": "Boltzmann",
+      "value": 1,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "6a7c04e64591e7b2afb2b5c66737f219060d6faffa9b941b97c2a45220bac061"
+    },
+    {
+      "index": 6,
+      "family": "Boltzmann",
+      "value": 4,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "f52cd1ddbe7b6a683251a63284bff7f1f6b72b43112bb55ccbb0ac6fa20a2b3d"
+    },
+    {
+      "index": 7,
+      "family": "Boltzmann",
+      "value": 16,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "35db993c415715873dca1ee5cfc1ec8646591e271eb526577484837e1fcb4b08"
+    },
+    {
+      "index": 8,
+      "family": "Boltzmann",
+      "value": 64,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "3345afac0b4f72747911433e0f1f1e20c69854995e3edb90f29774d5969f8939"
+    },
+    {
+      "index": 9,
+      "family": "Boltzmann",
+      "value": 256,
+      "rows": 286,
+      "fits": 52,
+      "sha256": "28330eaeea927f637a301c3b436492f8747d4f9daa3286f2627fba416d9d1add"
+    }
+  ]
+}

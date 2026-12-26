@@ -1,0 +1,21 @@
+RankSearch.lean:62:8: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RankSearch.lean:69:8: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RankSearch.lean:75:8: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RankSearch.lean:81:8: warning: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+RankSearch.lean:95:8: warning: Unused tactic linter: `push_cast at hh0 hh1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'O35Formal.native_rank_score_search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.absTransferRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.absTransferLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.rankTree_tolerance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_tolerant_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.rankTree_midpoints_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

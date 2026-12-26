@@ -1,0 +1,4 @@
+'O35Formal.majorityFive_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.majorityFive_errorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.majorityFive_risk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.majorityCompile_risk' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+RateUpper.lean:69:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O35Formal.nativePure_feasible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_outer_rate_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

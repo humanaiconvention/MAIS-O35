@@ -1,0 +1,7 @@
+'O35Formal.pair_score_shared_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.queryScore_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_pair_compatible_of_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.O34_inverse_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.physicalRadius_le_of_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.O34_positive_floor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.O34_zero_floor' depends on axioms: [propext, Classical.choice, Quot.sound]

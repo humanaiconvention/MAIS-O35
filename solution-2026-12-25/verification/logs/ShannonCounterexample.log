@@ -1,0 +1,55 @@
+ShannonCounterexample.lean:33:69: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [score, additiveGap, Op, bitMass, bitIndex, childParam]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ShannonCounterexample.lean:149:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ShannonCounterexample.lean:166:43: warning: This simp argument is unused:
+  Fin.reduceEq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.isValue, if_true, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ShannonCounterexample.lean:166:56: warning: This simp argument is unused:
+  if_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.isValue, Fin.reduceEq, if_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ShannonCounterexample.lean:166:64: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.isValue, Fin.reduceEq, if_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'O35Formal.additive_utility_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.additive_pin_formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.additive_score_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.shared_table_score_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.additive_O34_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalar_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalarLocus_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalarLocus_O34' depends on axioms: [propext, Classical.choice, Quot.sound]
+ShannonCounterexample.lean:299:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'O35Formal.scalarOptimalWorld_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalarGrid_native_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalar_noise_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.momentBase_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.momentBase_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.momentBase_shannon_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalarCut_queryScore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalarReport_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalarBisect_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalar_noiseless_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalar_factor_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.scalar_noisy_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.native_shannon_multiplier_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

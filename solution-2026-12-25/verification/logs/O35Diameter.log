@@ -1,0 +1,11 @@
+O35Diameter.lean:36:58: warning: Variable name `hlam` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hlam
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'O35Formal.native_outer_diameter_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.O34Local_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeDiameter_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeDiameter_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'O35Formal.nativeDiameter_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
